@@ -1,0 +1,399 @@
+[Script Info]
+Title: English (US)
+Original Script: rzpc  [http://www.crunchyroll.com/user/rzpc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: Episode Title,Times New Roman,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0300,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.48,0:00:02.93,main,184,0000,0000,0000,,As you have heard,
+Dialogue: 0,0:00:02.93,0:00:06.76,main,184,0000,0000,0000,,the city is currently at the \Nmercy of the Witch's Cult.
+Dialogue: 0,0:00:07.20,0:00:10.23,main,184,0000,0000,0000,,If you act carelessly, \Nthey will not be lenient.
+Dialogue: 0,0:00:10.66,0:00:12.58,main,Emilia,0000,0000,0000,,I understand the Witch's Cult,
+Dialogue: 0,0:00:12.58,0:00:17.20,main,Emilia,0000,0000,0000,,but before I came here, I met someone \Nwho claimed to be a Sin Archbishop.
+Dialogue: 0,0:00:17.20,0:00:21.39,main,Emilia,0000,0000,0000,,But it wasn't Lust. She called herself Wrath.
+Dialogue: 0,0:00:21.39,0:00:21.99,main,184,0000,0000,0000,,Yes.
+Dialogue: 0,0:00:22.38,0:00:26.96,main,184,0000,0000,0000,,There are multiple Sin Archbishops \Nin this city at the moment.
+Dialogue: 0,0:00:26.96,0:00:28.58,main,184,0000,0000,0000,,Our husband is one of them.
+Dialogue: 0,0:00:28.58,0:00:31.41,main,Emilia,0000,0000,0000,,Regulus is a Sin Archbishop?
+Dialogue: 0,0:00:31.92,0:00:35.69,main,Emilia,0000,0000,0000,,So... when she mentioned a wedding \Nwith a silver-haired girl...
+Dialogue: 0,0:00:35.69,0:00:36.97,main,Emilia,0000,0000,0000,,did she mean me?
+Dialogue: 0,0:00:37.88,0:00:43.89,main,Emilia,0000,0000,0000,,Then... if I were to run away, \NPriestella would be flooded?
+Dialogue: 0,0:00:44.17,0:00:46.19,main,184,0000,0000,0000,,It appears you understand.
+Dialogue: 0,0:00:46.19,0:00:47.89,main,184,0000,0000,0000,,Now, let's change your clothes.
+Dialogue: 0,0:00:52.19,0:00:53.46,main,Emilia,0000,0000,0000,,Subaru...
+Dialogue: 0,0:00:54.06,0:00:57.59,main,184,0000,0000,0000,,You spoke that name earlier, as well.
+Dialogue: 0,0:00:58.28,0:00:59.27,main,184,0000,0000,0000,,Is it a man?
+Dialogue: 0,0:01:00.11,0:01:00.81,main,Emilia,0000,0000,0000,,Yes.
+Dialogue: 0,0:01:02.54,0:01:04.21,main,Emilia,0000,0000,0000,,He's my knight.
+Dialogue: 0,0:01:33.28,0:01:34.49,main,Priscilla,0000,0000,0000,,Fool.
+Dialogue: 0,0:01:35.72,0:01:39.91,main,Priscilla,0000,0000,0000,,How long are you going to keep \Nthat idiotic look on your face?
+Dialogue: 0,0:01:44.25,0:01:45.40,main,Subaru,0000,0000,0000,,Priscilla?!
+Dialogue: 0,0:01:45.40,0:01:46.91,main,Priscilla,0000,0000,0000,,Who else would I be?
+Dialogue: 0,0:01:47.38,0:01:49.26,main,Subaru,0000,0000,0000,,Wait, we fell into the waterway?
+Dialogue: 0,0:01:49.26,0:01:50.85,main,Subaru,0000,0000,0000,,Did it flood or something?
+Dialogue: 0,0:01:50.85,0:01:53.28,main,Liliana,0000,0000,0000,,It did exactly that, Natsuki-sama!
+Dialogue: 0,0:01:53.28,0:01:57.59,main,Liliana,0000,0000,0000,,It gave me such a shock, \Nmy legs won't stop shaking!
+Dialogue: 0,0:01:57.59,0:01:59.93,main,Liliana,0000,0000,0000,,I look like I'm doing some new dance!
+Dialogue: 0,0:01:59.93,0:02:02.12,main,Subaru,0000,0000,0000,,Liliana! You're okay!
+Dialogue: 0,0:02:02.12,0:02:07.56,main,Priscilla,0000,0000,0000,,That boorish broadcast happened shortly \Nafter you people left the park.
+Dialogue: 0,0:02:08.38,0:02:14.55,main,Priscilla,0000,0000,0000,,And then the water pouring out of the Great \NWatergate washed away every last bit of the city.
+Dialogue: 0,0:02:18.62,0:02:19.36,main,Subaru,0000,0000,0000,,My leg...
+Dialogue: 0,0:02:19.36,0:02:21.68,main,Subaru,0000,0000,0000,,is... still there?
+Dialogue: 0,0:02:25.61,0:02:27.58,main,Liliana,0000,0000,0000,,Wh-What's the matter?
+Dialogue: 0,0:02:29.70,0:02:32.00,main,Liliana,0000,0000,0000,,Wh-Wh-What the heck is that?!
+Dialogue: 0,0:02:32.51,0:02:35.39,main,Subaru,0000,0000,0000,,That's not an effect of healing magic, is it?
+Dialogue: 0,0:02:37.74,0:02:38.97,main,Priscilla,0000,0000,0000,,Don't scream.
+Dialogue: 0,0:02:47.02,0:02:48.50,main,Liliana,0000,0000,0000,,Ew!
+Dialogue: 0,0:02:50.37,0:02:53.79,main,Subaru,0000,0000,0000,,Capella... She dripped blood on my leg.
+Dialogue: 0,0:02:53.79,0:02:54.73,main,Subaru,0000,0000,0000,,Dragon blood!
+Dialogue: 0,0:02:55.23,0:02:56.58,main,Priscilla,0000,0000,0000,,Dragon blood.
+Dialogue: 0,0:02:56.58,0:03:01.34,main,Priscilla,0000,0000,0000,,That's one of the three treasures the Holy \NDragon bestowed upon Lugunica's royal family.
+Dialogue: 0,0:03:03.69,0:03:07.94,main,Liliana,0000,0000,0000,,It shall bless the withered \Nearth with abundance,
+Dialogue: 0,0:03:07.94,0:03:12.04,main,Liliana,0000,0000,0000,,the scars of destruction with regeneration,
+Dialogue: 0,0:03:12.43,0:03:20.95,main,Liliana,0000,0000,0000,,and unrelenting illness \Nwith immediate healing
+Dialogue: 0,0:03:23.19,0:03:25.05,main,Liliana,0000,0000,0000,,That's a verse from a song passed down
+Dialogue: 0,0:03:25.05,0:03:28.54,main,Liliana,0000,0000,0000,,in the royal family about its friendship \Nwith the Holy Dragon, Volcanica.
+Dialogue: 0,0:03:28.54,0:03:32.56,main,Subaru,0000,0000,0000,,That makes dragon blood \Nsound pretty omnipotent...
+Dialogue: 0,0:03:32.56,0:03:33.49,main,Subaru,0000,0000,0000,,Ow!
+Dialogue: 0,0:03:34.27,0:03:38.38,main,Priscilla,0000,0000,0000,,Hm. It appears wounds that \Naren't on your leg don't heal.
+Dialogue: 0,0:03:38.38,0:03:40.78,main,Subaru,0000,0000,0000,,Don't just go around \Ncasually stabbing people!
+Dialogue: 0,0:03:42.13,0:03:45.22,main,Subaru,0000,0000,0000,,So what happened to all the others?
+Dialogue: 0,0:03:45.22,0:03:47.35,main,Subaru,0000,0000,0000,,Garfiel, Wilhelm-san, and the rest of them?
+Dialogue: 0,0:03:47.35,0:03:49.12,main,Subaru,0000,0000,0000,,And what about Crusch-san?
+Dialogue: 0,0:03:49.42,0:03:52.46,main,Liliana,0000,0000,0000,,I don't know anything about them,
+Dialogue: 0,0:03:52.46,0:03:57.48,main,Liliana,0000,0000,0000,,but the silver lining is that the watergate \Nthat opened quickly closed again.
+Dialogue: 0,0:03:57.48,0:04:00.17,main,Liliana,0000,0000,0000,,Almost all the citizens made it to a shelter.
+Dialogue: 0,0:04:00.55,0:04:06.94,main,Priscilla,0000,0000,0000,,The Sin Archbishop of Lust added \Nthree new demands to her list.
+Dialogue: 0,0:04:06.94,0:04:09.10,main,Priscilla,0000,0000,0000,,It would seem your foolish \Nself was not aware of that.
+Dialogue: 0,0:04:09.10,0:04:10.72,main,Subaru,0000,0000,0000,,Three more?
+Dialogue: 0,0:04:10.72,0:04:11.60,main,Priscilla,0000,0000,0000,,Yes.
+Dialogue: 0,0:04:11.60,0:04:15.51,main,Priscilla,0000,0000,0000,,In addition to the remains of the \Nwitch said to lie in this city,
+Dialogue: 0,0:04:15.51,0:04:19.40,main,Priscilla,0000,0000,0000,,she now demands the Tome of Wisdom,\Nthe artificial spirit,
+Dialogue: 0,0:04:19.40,0:04:20.77,main,Priscilla,0000,0000,0000,,and...
+Dialogue: 0,0:04:22.39,0:04:24.99,main,Priscilla,0000,0000,0000,,the wedding with the silver-haired girl.
+Dialogue: 0,0:04:27.74,0:04:28.90,main,Priscilla,0000,0000,0000,,So...
+Dialogue: 0,0:04:29.37,0:04:31.27,main,Priscilla,0000,0000,0000,,What will you do, fool?
+Dialogue: 0,0:04:31.99,0:04:33.74,main,Subaru,0000,0000,0000,,Oh, damn it!
+Dialogue: 0,0:04:33.74,0:04:36.29,main,Subaru,0000,0000,0000,,Like hell I'm gonna let her win!
+Dialogue: 0,0:04:36.42,0:04:38.21,main,Subaru,0000,0000,0000,,I'll kick her ass!
+Dialogue: 0,0:04:39.74,0:04:40.92,main,Priscilla,0000,0000,0000,,That's a surprise.
+Dialogue: 0,0:04:41.38,0:04:45.41,main,Priscilla,0000,0000,0000,,This isn't enough to make \Nyou lose heart, then?
+Dialogue: 0,0:04:45.41,0:04:47.14,main,Subaru,0000,0000,0000,,Damn right!
+Dialogue: 0,0:04:47.14,0:04:51.68,main,Subaru,0000,0000,0000,,I'm gonna regroup, and this time, I'll \Nrun all of those bastards out of town!
+Dialogue: 0,0:04:52.44,0:04:53.64,main,Priscilla,0000,0000,0000,,Can you do that?
+Dialogue: 0,0:04:53.64,0:04:56.06,main,Subaru,0000,0000,0000,,It's not about whether I can or can't!
+Dialogue: 0,0:04:56.06,0:04:58.26,main,Subaru,0000,0000,0000,,It's about whether I will or won't!
+Dialogue: 0,0:04:59.50,0:05:01.41,main,Priscilla,0000,0000,0000,,I commend your mettle.
+Dialogue: 0,0:05:02.72,0:05:03.78,main,Priscilla,0000,0000,0000,,And for that...
+Dialogue: 0,0:05:03.78,0:05:05.90,main,Priscilla,0000,0000,0000,,I'll give you a reward.
+Dialogue: 0,0:05:10.63,0:05:12.95,main,Subaru,0000,0000,0000,,Hey! What the hell are you—
+Dialogue: 0,0:05:15.54,0:05:18.90,main,Liliana,0000,0000,0000,,Oh, no! Demi-beasts!
+Dialogue: 0,0:05:18.90,0:05:19.88,main,Subaru,0000,0000,0000,,Demi-beasts?
+Dialogue: 0,0:05:28.40,0:05:30.75,main,Priscilla,0000,0000,0000,,Well? Ugly, aren't they?
+Dialogue: 0,0:05:30.75,0:05:34.75,main,Priscilla,0000,0000,0000,,These are the hideous inferiorities \Nthat now run rampant in this city.
+Dialogue: 0,0:05:35.17,0:05:39.99,main,Priscilla,0000,0000,0000,,Every one of them gives the impression that \Ntheir creator had zero sense of beauty.
+Dialogue: 0,0:05:39.99,0:05:41.82,main,Priscilla,0000,0000,0000,,They're no more than a bad joke.
+Dialogue: 0,0:05:44.65,0:05:47.86,main,Subaru,0000,0000,0000,,Capella... Don't tell me she...
+Dialogue: 0,0:05:53.87,0:05:57.12,main,Priscilla,0000,0000,0000,,You all look unbearably pathetic.
+Dialogue: 0,0:05:57.87,0:06:01.03,main,Priscilla,0000,0000,0000,,Which is why, as I am so merciful,
+Dialogue: 0,0:06:01.03,0:06:03.37,main,Priscilla,0000,0000,0000,,I will perform your last rites!
+Dialogue: 0,0:06:21.66,0:06:25.78,main,Priscilla,0000,0000,0000,,The shine of this Yang Sword and \Nthe knowledge of the demi-beasts
+Dialogue: 0,0:06:25.78,0:06:28.74,main,Priscilla,0000,0000,0000,,are my reward for you.
+Dialogue: 0,0:06:31.57,0:06:34.66,main,Subaru,0000,0000,0000,,Just what the hell are \Nyou actually capable of?
+Dialogue: 0,0:06:34.97,0:06:38.50,main,Priscilla,0000,0000,0000,,Keep spacing out and you'll \Nbe left behind, fool.
+Dialogue: 0,0:06:39.48,0:06:41.90,main,Priscilla,0000,0000,0000,,My objective is just ahead.
+Dialogue: 0,0:06:42.47,0:06:47.59,main,Priscilla,0000,0000,0000,,Witness one more current reality \Nof this city with your own eyes.
+Dialogue: 0,0:06:52.50,0:06:55.51,main,Subaru,0000,0000,0000,,What's with the mood in here?
+Dialogue: 0,0:06:55.89,0:06:57.96,main,Priestella,0000,0000,0000,,Hm... Not here, either...
+Dialogue: 0,0:06:57.96,0:07:01.42,main,Subaru,0000,0000,0000,,Damn it! Even I'm starting to feel sick!
+Dialogue: 0,0:07:01.76,0:07:04.85,main,Priscilla,0000,0000,0000,,Well, that's how it goes \Nwith the foolish masses.
+Dialogue: 0,0:07:04.85,0:07:07.86,main,Priscilla,0000,0000,0000,,Hit them the tiniest little bit, \Nand they're so easily swallowed up.
+Dialogue: 0,0:07:08.28,0:07:12.53,main,Subaru,0000,0000,0000,,Wait... The Authority of Wrath?\NIs this its effect?
+Dialogue: 0,0:07:12.53,0:07:13.85,main,Man,0000,0000,0000,,Hey, you!
+Dialogue: 0,0:07:13.85,0:07:16.37,main,Man,0000,0000,0000,,What the hell have you \Nbeen staring at me for?
+Dialogue: 0,0:07:16.37,0:07:17.91,main,Man,0000,0000,0000,,If you've got something to say, say it!
+Dialogue: 0,0:07:17.91,0:07:20.73,main,Youth,0000,0000,0000,,You're too old to be wearing your \Nfrustration on your sleeve, asshole!
+Dialogue: 0,0:07:20.73,0:07:22.87,main,Woman,0000,0000,0000,,No! Stop it!
+Dialogue: 0,0:07:22.87,0:07:23.94,main,Guy1,0000,0000,0000,,Shut your damn mouth!
+Dialogue: 0,0:07:23.94,0:07:25.65,main,Guy2,0000,0000,0000,,We've all been holding it in!
+Dialogue: 0,0:07:30.13,0:07:33.30,main,Subaru,0000,0000,0000,,No... This is gonna turn into a riot!
+Dialogue: 0,0:07:34.24,0:07:35.56,main,Priscilla,0000,0000,0000,,Nonsense.
+Dialogue: 0,0:07:35.56,0:07:38.39,main,Priscilla,0000,0000,0000,,You're losing your composure \Njust the same as they are.
+Dialogue: 0,0:07:38.76,0:07:40.79,main,Priscilla,0000,0000,0000,,Keep quiet and listen, fool.
+Dialogue: 0,0:07:45.92,0:07:47.11,main,Liliana,0000,0000,0000,,A song's come to me!
+Dialogue: 0,0:07:47.75,0:07:51.32,main,Liliana,0000,0000,0000,,Please listen. This is "Priestella, \NSwaying on the Water's Surface."
+Dialogue: 0,0:07:52.66,0:08:02.44,main,Liliana,0000,0000,0000,,Remember the murmuring of the stream
+Dialogue: 0,0:08:02.81,0:08:09.91,main,Liliana,0000,0000,0000,,And the joy you feel when \Nthe light breaks through
+Dialogue: 0,0:08:10.43,0:08:20.35,main,Liliana,0000,0000,0000,,Don't forget the bustling city streets
+Dialogue: 0,0:08:20.72,0:08:27.93,main,Liliana,0000,0000,0000,,Let it soothe your parched heart
+Dialogue: 0,0:08:30.53,0:08:37.33,main,Liliana,0000,0000,0000,,Sadness is carried away on the wind
+Dialogue: 0,0:08:40.03,0:08:47.00,main,Liliana,0000,0000,0000,,The waves wash away all conflict
+Dialogue: 0,0:08:48.58,0:08:58.19,main,Liliana,0000,0000,0000,,The sparkling bubbles on the \Nsurface are still by your side
+Dialogue: 0,0:08:58.19,0:09:07.31,main,Liliana,0000,0000,0000,,See, even your tears transform into light
+Dialogue: 0,0:09:07.65,0:09:17.77,main,Liliana,0000,0000,0000,,Jewels reflected on the surface
+Dialogue: 0,0:09:26.10,0:09:29.17,main,Liliana,0000,0000,0000,,Thank you for listening.
+Dialogue: 0,0:09:33.70,0:09:38.72,main,Liliana,0000,0000,0000,,Hi there! Sorry you had to see—and \Nhear—that embarrassing moment!
+Dialogue: 0,0:09:38.72,0:09:40.20,main,Subaru,0000,0000,0000,,You're...
+Dialogue: 0,0:09:40.20,0:09:42.72,main,Priscilla,0000,0000,0000,,Have you returned to your senses, peasant?
+Dialogue: 0,0:09:42.72,0:09:44.89,main,Priscilla,0000,0000,0000,,The little songstress has done well.
+Dialogue: 0,0:09:44.89,0:09:50.40,main,Priscilla,0000,0000,0000,,This is the ugly, meaningless reality \Nthat is occurring throughout the city.
+Dialogue: 0,0:09:50.90,0:09:55.13,main,Priscilla,0000,0000,0000,,You called this unpleasant mood the \N"Authority of Wrath," did you not?
+Dialogue: 0,0:09:55.13,0:09:58.99,main,Subaru,0000,0000,0000,,Yeah. The Authority of Wrath throws \Npeople's emotions into chaos.
+Dialogue: 0,0:09:59.36,0:10:02.46,main,Subaru,0000,0000,0000,,A shelter this full of unrest \Nis the perfect prey for her.
+Dialogue: 0,0:10:03.49,0:10:05.47,main,Subaru,0000,0000,0000,,Priscilla, you—
+Dialogue: 0,0:10:04.61,0:10:07.51,top,Liliana,0000,0000,0000,,That just means it's my time to shine!
+Dialogue: 0,0:10:07.51,0:10:09.90,main,Liliana,0000,0000,0000,,Captivating people with my song
+Dialogue: 0,0:10:09.90,0:10:12.88,main,Liliana,0000,0000,0000,,is the only thing I've ever wanted to do!
+Dialogue: 0,0:10:13.19,0:10:17.94,main,Subaru,0000,0000,0000,,You mentioned your "objective." \NWas it bringing Liliana here to do this?
+Dialogue: 0,0:10:17.94,0:10:22.22,main,Priscilla,0000,0000,0000,,Nonsense. I'm only looking for Schult.
+Dialogue: 0,0:10:22.71,0:10:24.47,main,Priscilla,0000,0000,0000,,What is that look on your face?
+Dialogue: 0,0:10:24.82,0:10:25.84,main,Subaru,0000,0000,0000,,Nothing.
+Dialogue: 0,0:10:26.37,0:10:29.80,main,Subaru,0000,0000,0000,,I'm gonna head back to the Muse \NCompany and join up with my friends.
+Dialogue: 0,0:10:29.80,0:10:30.73,main,Subaru,0000,0000,0000,,What about you?
+Dialogue: 0,0:10:31.05,0:10:33.19,main,Priscilla,0000,0000,0000,,I have things I need to do.
+Dialogue: 0,0:10:33.19,0:10:36.95,main,Subaru,0000,0000,0000,,I guess so. See you later, then.
+Dialogue: 0,0:10:36.95,0:10:37.90,main,Subaru,0000,0000,0000,,Thanks!
+Dialogue: 0,0:10:43.83,0:10:46.63,main,Regulus,0000,0000,0000,,Ah, very nice!
+Dialogue: 0,0:10:46.63,0:10:50.21,main,Regulus,0000,0000,0000,,I just knew white would suit you perfectly.
+Dialogue: 0,0:10:50.90,0:10:51.92,main,Emilia,0000,0000,0000,,Thank you...
+Dialogue: 0,0:10:51.92,0:10:56.06,main,Regulus,0000,0000,0000,,You look unhappy. It doesn't suit you.
+Dialogue: 0,0:10:56.06,0:10:58.64,main,Regulus,0000,0000,0000,,Is there something bothering you?
+Dialogue: 0,0:11:01.42,0:11:06.31,main,Regulus,0000,0000,0000,,Number 184, did anything happen \Nto her while she was changing?
+Dialogue: 0,0:11:06.31,0:11:10.57,main,184,0000,0000,0000,,Forgive my saying so, but I suspect \Nit was Capella-sama's broadcast.
+Dialogue: 0,0:11:10.95,0:11:12.27,main,Regulus,0000,0000,0000,,Broadcast?
+Dialogue: 0,0:11:12.78,0:11:14.81,main,Regulus,0000,0000,0000,,Oh, that?
+Dialogue: 0,0:11:14.81,0:11:20.58,main,Regulus,0000,0000,0000,,That meat-obsessed woman's voice always \Ngrated on me, so I just ignored it.
+Dialogue: 0,0:11:20.58,0:11:24.54,main,Regulus,0000,0000,0000,,I suppose it would be unsettling to \Na girl hearing it for the first time.
+Dialogue: 0,0:11:24.54,0:11:26.28,main,Regulus,0000,0000,0000,,Isn't it awful?
+Dialogue: 0,0:11:26.28,0:11:31.43,main,Regulus,0000,0000,0000,,You don't need to concern yourself with the \Nranting of a toxic woman who's unworthy of love.
+Dialogue: 0,0:11:31.43,0:11:34.29,main,Regulus,0000,0000,0000,,You have a face that {\i1}I{\i0} can love.
+Dialogue: 0,0:11:34.29,0:11:35.44,main,Emilia,0000,0000,0000,,Um...
+Dialogue: 0,0:11:35.44,0:11:37.34,main,Regulus,0000,0000,0000,,You still don't feel better?
+Dialogue: 0,0:11:37.67,0:11:42.18,main,Regulus,0000,0000,0000,,How can I lift my bride's spirits with \Nour wedding just around the corner?
+Dialogue: 0,0:11:45.11,0:11:46.88,main,Regulus,0000,0000,0000,,What a bitter expression.
+Dialogue: 0,0:11:46.88,0:11:48.27,main,Regulus,0000,0000,0000,,Have you no answer?
+Dialogue: 0,0:11:48.71,0:11:52.44,main,Emilia,0000,0000,0000,,I'm sorry. I think... I might be a bit tired.
+Dialogue: 0,0:11:52.79,0:11:54.45,main,Emilia,0000,0000,0000,,May I rest for a while?
+Dialogue: 0,0:11:54.45,0:11:58.00,main,Regulus,0000,0000,0000,,I see. That was negligence on my part.
+Dialogue: 0,0:11:58.00,0:11:59.43,main,Regulus,0000,0000,0000,,I apologize.
+Dialogue: 0,0:11:59.43,0:12:04.15,main,Regulus,0000,0000,0000,,My wives and I will prepare \Nthe venue. You needn't worry.
+Dialogue: 0,0:12:04.15,0:12:04.99,main,Emilia,0000,0000,0000,,Venue?
+Dialogue: 0,0:12:05.83,0:12:08.43,main,Regulus,0000,0000,0000,,There's a temple close by.
+Dialogue: 0,0:12:08.43,0:12:11.54,main,Regulus,0000,0000,0000,,All my wives are working together \Nto prepare it for our wedding.
+Dialogue: 0,0:12:12.19,0:12:15.28,main,Regulus,0000,0000,0000,,I have 291 wives in total.
+Dialogue: 0,0:12:15.28,0:12:17.51,main,Regulus,0000,0000,0000,,Many of them have, sadly, already perished.
+Dialogue: 0,0:12:17.91,0:12:20.23,main,Regulus,0000,0000,0000,,There are 53 who remain alive,
+Dialogue: 0,0:12:20.23,0:12:22.97,main,Regulus,0000,0000,0000,,and adding you to the ranks will make 54.
+Dialogue: 0,0:12:23.30,0:12:27.73,main,Regulus,0000,0000,0000,,I will love you and all of them equally.
+Dialogue: 0,0:12:27.73,0:12:31.06,main,Emilia,0000,0000,0000,,Th-Thank you. I'll remember that.
+Dialogue: 0,0:12:31.06,0:12:32.31,main,Regulus,0000,0000,0000,,Good girl!
+Dialogue: 0,0:12:33.19,0:12:35.78,main,Regulus,0000,0000,0000,,Incidentally, I was thinking...
+Dialogue: 0,0:12:35.78,0:12:40.03,main,Regulus,0000,0000,0000,,While failing to notice my bride's \Nexhaustion was my own blunder,
+Dialogue: 0,0:12:40.03,0:12:47.00,main,Regulus,0000,0000,0000,,do you not think that the one who was \Nclosest to you should have noticed?
+Dialogue: 0,0:12:47.30,0:12:48.00,main,Emilia,0000,0000,0000,,Watch out!
+Dialogue: 0,0:12:49.21,0:12:52.92,main,Regulus,0000,0000,0000,,Oh, I'm sorry! I wasn't thinking.
+Dialogue: 0,0:12:52.92,0:12:56.22,main,Regulus,0000,0000,0000,,Well, I'll be in another room.\NI have things to do.
+Dialogue: 0,0:12:59.17,0:13:00.62,main,Emilia,0000,0000,0000,,Did he just...
+Dialogue: 0,0:13:00.62,0:13:03.51,main,184,0000,0000,0000,,Thank you for saving me.
+Dialogue: 0,0:13:05.44,0:13:07.82,main,Emilia,0000,0000,0000,,Wait! That's not right!
+Dialogue: 0,0:13:07.82,0:13:10.35,main,Emilia,0000,0000,0000,,He almost killed you just now!
+Dialogue: 0,0:13:10.79,0:13:13.99,main,184,0000,0000,0000,,I thanked you for saving me.
+Dialogue: 0,0:13:13.99,0:13:17.07,main,184,0000,0000,0000,,It is not within my rights \Nto ask anything further.
+Dialogue: 0,0:13:17.07,0:13:19.56,main,Emilia,0000,0000,0000,,We're not talking about rights or duties!
+Dialogue: 0,0:13:19.56,0:13:21.74,main,Emilia,0000,0000,0000,,This is much more important!
+Dialogue: 0,0:13:21.74,0:13:24.35,main,Emilia,0000,0000,0000,,Are all the wives at the \Ntemple like this, too?
+Dialogue: 0,0:13:24.35,0:13:28.50,main,Emilia,0000,0000,0000,,Do they all make themselves as small \Nas possible because they fear Regulus?
+Dialogue: 0,0:13:28.50,0:13:31.09,main,Emilia,0000,0000,0000,,Do they quietly accept it \Nwhen he tries to kill them?
+Dialogue: 0,0:13:31.09,0:13:34.13,main,184,0000,0000,0000,,That is simply how some \Nspousal relationships work.
+Dialogue: 0,0:13:34.87,0:13:36.79,main,184,0000,0000,0000,,You will get used to it, too, in time.
+Dialogue: 0,0:13:36.79,0:13:38.63,main,Emilia,0000,0000,0000,,That's not right!
+Dialogue: 0,0:13:38.63,0:13:42.76,main,Emilia,0000,0000,0000,,Shouldn't marriage be the happiest, \Nhappiest picture of happiness?
+Dialogue: 0,0:13:43.01,0:13:45.63,main,184,0000,0000,0000,,Marriage can take place without happiness.
+Dialogue: 0,0:13:45.89,0:13:48.20,main,184,0000,0000,0000,,Do as our husband commands.
+Dialogue: 0,0:13:48.98,0:13:51.69,main,Emilia,0000,0000,0000,,But that's... not right...
+Dialogue: 0,0:13:54.15,0:13:56.81,main,Subaru,0000,0000,0000,,Go away! Don't come near me!
+Dialogue: 0,0:14:10.79,0:14:12.37,main,Subaru,0000,0000,0000,,Julius!
+Dialogue: 0,0:14:12.37,0:14:14.79,main,Julius,0000,0000,0000,,Subaru, I'm glad you're safe.
+Dialogue: 0,0:14:14.79,0:14:16.68,main,Subaru,0000,0000,0000,,Yeah, by the skin of my teeth.
+Dialogue: 0,0:14:16.68,0:14:18.60,main,Subaru,0000,0000,0000,,Glad to see you're okay, though.
+Dialogue: 0,0:14:19.10,0:14:20.41,main,Subaru,0000,0000,0000,,Where are the others?
+Dialogue: 0,0:14:20.41,0:14:22.94,main,Julius,0000,0000,0000,,With your safety confirmed, \Nall those who fought
+Dialogue: 0,0:14:22.94,0:14:25.97,main,Julius,0000,0000,0000,,to take back the government \Noffice have returned alive.
+Dialogue: 0,0:14:25.97,0:14:26.76,main,Julius,0000,0000,0000,,However...
+Dialogue: 0,0:14:27.28,0:14:29.47,main,Julius,0000,0000,0000,,The Muse Company was attacked.
+Dialogue: 0,0:14:30.66,0:14:33.36,main,Subaru,0000,0000,0000,,But there were a lot of injured people there!
+Dialogue: 0,0:14:33.36,0:14:35.10,main,Subaru,0000,0000,0000,,Where's Beatrice?! And everyone else?!
+Dialogue: 0,0:14:35.10,0:14:36.90,main,Julius,0000,0000,0000,,Calm down.
+Dialogue: 0,0:14:36.90,0:14:39.73,main,Julius,0000,0000,0000,,We have relocated our base of \Noperations to the government office.
+Dialogue: 0,0:14:40.13,0:14:41.44,main,Subaru,0000,0000,0000,,The government office?
+Dialogue: 0,0:14:41.81,0:14:43.23,main,Subaru,0000,0000,0000,,We got it back?
+Dialogue: 0,0:14:45.97,0:14:47.53,main,Felis,0000,0000,0000,,You useless garbage!
+Dialogue: 0,0:14:49.55,0:14:51.45,main,Wilhelm,0000,0000,0000,,I cannot begin to apologize.
+Dialogue: 0,0:14:51.45,0:14:53.03,main,Felis,0000,0000,0000,,Make some excuse!
+Dialogue: 0,0:14:53.03,0:14:56.95,main,Felis,0000,0000,0000,,Convince me that there was some \Nreason why it couldn't be avoided!
+Dialogue: 0,0:14:57.44,0:15:00.98,main,Felis,0000,0000,0000,,Why... Why is everyone...
+Dialogue: 0,0:15:00.98,0:15:02.58,main,Ricardo,0000,0000,0000,,Oh, you're back, eh?
+Dialogue: 0,0:15:02.58,0:15:04.29,main,Ricardo,0000,0000,0000,,Here. You forgot something.
+Dialogue: 0,0:15:05.27,0:15:06.72,main,Subaru,0000,0000,0000,,You found this?
+Dialogue: 0,0:15:06.72,0:15:10.85,main,Ricardo,0000,0000,0000,,It was being used to restrain the \Nduchess and the black dragon.
+Dialogue: 0,0:15:10.85,0:15:12.02,main,Subaru,0000,0000,0000,,Oh...
+Dialogue: 0,0:15:12.61,0:15:14.31,main,Subaru,0000,0000,0000,,What happened to Crusch-san?
+Dialogue: 0,0:15:14.79,0:15:17.77,main,Julius,0000,0000,0000,,She did make it back, but...
+Dialogue: 0,0:15:18.71,0:15:22.03,main,Felis,0000,0000,0000,,I'll be with Crusch-sama.
+Dialogue: 0,0:15:27.50,0:15:28.94,main,Julius,0000,0000,0000,,You don't want to see her.
+Dialogue: 0,0:15:29.17,0:15:31.19,main,Ricardo,0000,0000,0000,,She was such a beauty.
+Dialogue: 0,0:15:31.19,0:15:32.91,main,Ricardo,0000,0000,0000,,It'll only hurt more to see her now.
+Dialogue: 0,0:15:33.56,0:15:35.62,main,Julius,0000,0000,0000,,Lust must have done something to her.
+Dialogue: 0,0:15:36.14,0:15:38.34,main,Julius,0000,0000,0000,,Some foreign substance entered her body,
+Dialogue: 0,0:15:38.34,0:15:41.67,main,Julius,0000,0000,0000,,and it's making her suffer from the inside.
+Dialogue: 0,0:15:47.19,0:15:48.68,main,Subaru,0000,0000,0000,,Dragon blood...
+Dialogue: 0,0:15:53.54,0:15:54.72,main,Emilia,0000,0000,0000,,There we go.
+Dialogue: 0,0:16:07.47,0:16:08.85,main,Emilia,0000,0000,0000,,I see.
+Dialogue: 0,0:16:08.85,0:16:11.32,main,Emilia,0000,0000,0000,,The four towers were all taken at once,
+Dialogue: 0,0:16:11.32,0:16:13.45,main,Emilia,0000,0000,0000,,and that's why nobody can move.
+Dialogue: 0,0:16:13.91,0:16:17.66,main,Emilia,0000,0000,0000,,Since the temple is right next door, \Nthis must be the Third District.
+Dialogue: 0,0:16:18.56,0:16:20.63,main,Emilia,0000,0000,0000,,Since there are multiple \NSin Archbishops here,
+Dialogue: 0,0:16:20.63,0:16:23.10,main,Emilia,0000,0000,0000,,if I can find out which \None is in which tower,
+Dialogue: 0,0:16:23.10,0:16:25.35,main,Emilia,0000,0000,0000,,I'm sure it would be helpful \Nfor Subaru and the others.
+Dialogue: 0,0:16:25.35,0:16:30.84,main,Regulus,0000,0000,0000,,Look, I just want to have a \Nwedding with my destined bride.
+Dialogue: 0,0:16:31.19,0:16:34.93,main,Regulus,0000,0000,0000,,I have no interest in \Nwhat you guys are doing.
+Dialogue: 0,0:16:35.39,0:16:39.33,main,Regulus,0000,0000,0000,,But the opening of the \Nwatergate was unacceptable.
+Dialogue: 0,0:16:39.33,0:16:42.31,main,Regulus,0000,0000,0000,,Your selfish actions made \Nmy bride feel uneasy
+Dialogue: 0,0:16:42.31,0:16:47.44,main,Regulus,0000,0000,0000,,and tainted my happy wedding, which should \Nhave been the brightest moment in my life!
+Dialogue: 0,0:16:47.44,0:16:50.05,main,Regulus,0000,0000,0000,,This is a grave violation of my rights!
+Dialogue: 0,0:16:51.16,0:16:55.12,main,Regulus,0000,0000,0000,,Your tower just happens to be \Nclearly visible from my location.
+Dialogue: 0,0:16:55.44,0:16:58.58,main,Regulus,0000,0000,0000,,From this distance, it would be \Nso easy to just blow it away.
+Dialogue: 0,0:17:00.07,0:17:03.67,main,Regulus,0000,0000,0000,,What? You're not the one \Nwho opened the watergate?
+Dialogue: 0,0:17:03.67,0:17:06.75,main,Regulus,0000,0000,0000,,Oh, come on! What kind of excuse is that?!
+Dialogue: 0,0:17:07.07,0:17:08.99,main,Regulus,0000,0000,0000,,You loathsome meat-obsessed woman!
+Dialogue: 0,0:17:10.15,0:17:12.71,main,Wife,0000,0000,0000,,Dear husband, do you have a moment?
+Dialogue: 0,0:17:13.41,0:17:14.77,main,Regulus,0000,0000,0000,,You may enter.
+Dialogue: 0,0:17:16.42,0:17:19.59,main,Wife,0000,0000,0000,,Preparation of the temple's \Ninterior is about to begin.
+Dialogue: 0,0:17:19.59,0:17:22.65,main,Regulus,0000,0000,0000,,Oh, it's already been that long?
+Dialogue: 0,0:17:22.65,0:17:24.31,main,Regulus,0000,0000,0000,,I'll be right there.
+Dialogue: 0,0:17:28.03,0:17:29.31,main,Emilia,0000,0000,0000,,That was close.
+Dialogue: 0,0:17:30.07,0:17:32.44,main,Emilia,0000,0000,0000,,Since this is the Third District,
+Dialogue: 0,0:17:32.44,0:17:35.66,main,Emilia,0000,0000,0000,,that must be the First District \Ntower I can see straight ahead.
+Dialogue: 0,0:17:35.66,0:17:37.83,main,Emilia,0000,0000,0000,,And based on what he just said,
+Dialogue: 0,0:17:37.83,0:17:40.54,main,Emilia,0000,0000,0000,,the one inside it is the \NSin Archbishop of Lust.
+Dialogue: 0,0:17:41.33,0:17:43.67,main,Emilia,0000,0000,0000,,I have to let Subaru know.
+Dialogue: 0,0:17:47.10,0:17:49.21,main,Anastasia,0000,0000,0000,,Let's get straight to the point.
+Dialogue: 0,0:17:49.84,0:17:52.18,main,Anastasia,0000,0000,0000,,Beatrice-chan is an artificial spirit, right?
+Dialogue: 0,0:17:53.52,0:17:56.64,main,Subaru,0000,0000,0000,,That's right. She's an artificial spirit.
+Dialogue: 0,0:17:57.26,0:17:59.74,main,Anastasia,0000,0000,0000,,You admitted that with \Nsurprisingly little hesitation.
+Dialogue: 0,0:17:59.74,0:18:02.23,main,Subaru,0000,0000,0000,,What matters is who our enemy is after.
+Dialogue: 0,0:18:02.23,0:18:04.98,main,Subaru,0000,0000,0000,,Hiding it now would only benefit them.
+Dialogue: 0,0:18:05.89,0:18:07.52,main,Anastasia,0000,0000,0000,,Benefit them...
+Dialogue: 0,0:18:08.55,0:18:11.19,main,Anastasia,0000,0000,0000,,Yeah. You're absolutely right.
+Dialogue: 0,0:18:11.62,0:18:14.92,main,Subaru,0000,0000,0000,,With that in mind, there's one \Nother thing I need to say.
+Dialogue: 0,0:18:14.92,0:18:18.66,main,Subaru,0000,0000,0000,,It's about one of their other \Nconditions, the Tome of Wisdom.
+Dialogue: 0,0:18:18.66,0:18:20.36,main,Anastasia,0000,0000,0000,,Let's hear it.
+Dialogue: 0,0:18:20.36,0:18:23.87,main,Anastasia,0000,0000,0000,,That was the one thing I knew nothin' \Nabout, and it was killin' me.
+Dialogue: 0,0:18:24.47,0:18:29.43,main,Subaru,0000,0000,0000,,The Tome of Wisdom is the prototype of the \NGospels they have in the Witch's Cult.
+Dialogue: 0,0:18:29.43,0:18:31.51,main,Subaru,0000,0000,0000,,It's the complete version \Nthat they were based on.
+Dialogue: 0,0:18:31.51,0:18:33.51,main,Anastasia,0000,0000,0000,,Who'd you hear that from?
+Dialogue: 0,0:18:33.51,0:18:35.20,main,Subaru,0000,0000,0000,,The witch who made it.
+Dialogue: 0,0:18:35.20,0:18:38.51,main,Julius,0000,0000,0000,,You heard it directly from \Na witch? Is that true?
+Dialogue: 0,0:18:38.51,0:18:41.02,main,Subaru,0000,0000,0000,,I'm absolutely serious.
+Dialogue: 0,0:18:41.32,0:18:44.44,main,Subaru,0000,0000,0000,,I met her, talked to her,\N got deceived and trapped by her...
+Dialogue: 0,0:18:44.44,0:18:46.44,main,Subaru,0000,0000,0000,,She put me through a lot, okay?
+Dialogue: 0,0:18:46.89,0:18:49.90,main,Subaru,0000,0000,0000,,Anyway, there were two Tomes of Wisdom,
+Dialogue: 0,0:18:50.70,0:18:52.99,main,Subaru,0000,0000,0000,,but they both burned to ashes.
+Dialogue: 0,0:18:52.99,0:18:56.28,main,Subaru,0000,0000,0000,,So neither one should exist anymore.
+Dialogue: 0,0:18:56.84,0:19:01.05,main,Anastasia,0000,0000,0000,,It's possible the Witch's Cult \Ndoesn't know they burned up.
+Dialogue: 0,0:19:01.05,0:19:02.92,main,Subaru,0000,0000,0000,,Yeah, it is.
+Dialogue: 0,0:19:02.92,0:19:07.75,main,Subaru,0000,0000,0000,,And of course, the last one is this \N"wedding with the silver-haired girl."
+Dialogue: 0,0:19:08.10,0:19:10.13,main,Subaru,0000,0000,0000,,Well, those nutjobs have it all wrong!
+Dialogue: 0,0:19:10.13,0:19:13.27,main,Subaru,0000,0000,0000,,I'm not letting them have \Na single damn one of them!
+Dialogue: 0,0:19:13.27,0:19:15.41,main,Anastasia,0000,0000,0000,,Natsuki-kun is right.
+Dialogue: 0,0:19:15.41,0:19:17.59,main,Anastasia,0000,0000,0000,,We can't give in to the \NWitch's Cult's demands.
+Dialogue: 0,0:19:17.89,0:19:21.35,main,Anastasia,0000,0000,0000,,Kiritaka-san entrusted us with this city.
+Dialogue: 0,0:19:21.70,0:19:23.29,main,Subaru,0000,0000,0000,,And where is he?
+Dialogue: 0,0:19:23.29,0:19:25.06,main,Anastasia,0000,0000,0000,,He's missing.
+Dialogue: 0,0:19:25.06,0:19:27.19,main,Anastasia,0000,0000,0000,,Which is why I have to fulfill his request.
+Dialogue: 0,0:19:27.56,0:19:29.80,main,Anastasia,0000,0000,0000,,I always repay my debts.
+Dialogue: 0,0:19:29.80,0:19:33.65,main,Anastasia,0000,0000,0000,,My pride as a merchant \Nof Kararagi demands it.
+Dialogue: 0,0:19:34.45,0:19:38.87,main,Julius,0000,0000,0000,,All residents are currently taking \Nrefuge in shelters throughout the city.
+Dialogue: 0,0:19:38.87,0:19:42.19,main,Julius,0000,0000,0000,,The people in many of the \Nshelters are filled with unrest,
+Dialogue: 0,0:19:42.19,0:19:45.37,main,Julius,0000,0000,0000,,and in some, that unrest has \Nawakened other impulses.
+Dialogue: 0,0:19:45.37,0:19:47.37,main,Julius,0000,0000,0000,,This may lead to dangerous outbursts.
+Dialogue: 0,0:19:47.99,0:19:51.71,main,Julius,0000,0000,0000,,We are doing our best to prevent \Nas much harm as possible, but...
+Dialogue: 0,0:19:51.71,0:19:54.07,main,Anastasia,0000,0000,0000,,Some shelters are already a lost cause.
+Dialogue: 0,0:19:54.07,0:19:56.30,main,Anastasia,0000,0000,0000,,People are gonna end up dying.
+Dialogue: 0,0:19:56.30,0:19:59.04,main,Anastasia,0000,0000,0000,,I think it's cowardly to mince \Nwords when it comes to that.
+Dialogue: 0,0:19:59.04,0:20:00.51,main,Julius,0000,0000,0000,,Anastasia-sama...
+Dialogue: 0,0:20:00.51,0:20:03.64,main,Anastasia,0000,0000,0000,,There are already casualties, \Nand there'll be more.
+Dialogue: 0,0:20:03.64,0:20:05.88,main,Anastasia,0000,0000,0000,,Now that we've decided to save a majority,
+Dialogue: 0,0:20:05.88,0:20:08.19,main,Anastasia,0000,0000,0000,,we can't avoid losing a minority.
+Dialogue: 0,0:20:08.49,0:20:12.40,main,Subaru,0000,0000,0000,,There's one thing you're \Nwrong about, Anastasia-san.
+Dialogue: 0,0:20:12.72,0:20:16.45,main,Subaru,0000,0000,0000,,I never said anything about \Nignoring small sacrifices
+Dialogue: 0,0:20:16.45,0:20:17.90,main,Subaru,0000,0000,0000,,in order to save the majority.
+Dialogue: 0,0:20:17.90,0:20:20.48,main,Anastasia,0000,0000,0000,,There ya go, bein' silly again.
+Dialogue: 0,0:20:20.48,0:20:24.15,main,Anastasia,0000,0000,0000,,That'd make it no different from what \Nhappened that first time at the castle.
+Dialogue: 0,0:20:24.15,0:20:27.99,main,Anastasia,0000,0000,0000,,And there were casualties when \Nwe took on the White Whale, too.
+Dialogue: 0,0:20:27.99,0:20:30.33,main,Anastasia,0000,0000,0000,,If you're a full-fledged knight now—
+Dialogue: 0,0:20:29.18,0:20:32.84,top,Subaru,0000,0000,0000,,The people who died fighting in \Nthat battle were prepared for it.
+Dialogue: 0,0:20:33.26,0:20:34.19,main,Subaru,0000,0000,0000,,But questioning
+Dialogue: 0,0:20:34.19,0:20:38.58,main,Subaru,0000,0000,0000,,the resolve of the people who've had their\Ncity turned into a battleground is wrong.
+Dialogue: 0,0:20:38.58,0:20:40.62,main,Subaru,0000,0000,0000,,People who've made up their minds
+Dialogue: 0,0:20:40.62,0:20:43.81,main,Subaru,0000,0000,0000,,need to be met by people with \Nthe same degree of resolve.
+Dialogue: 0,0:20:43.81,0:20:46.07,main,Subaru,0000,0000,0000,,Being aware of that at all times
+Dialogue: 0,0:20:46.07,0:20:49.52,main,Subaru,0000,0000,0000,,and being prepared for what it \Nmeans is what being a knight is.
+Dialogue: 0,0:20:49.99,0:20:52.71,main,Subaru,0000,0000,0000,,That's why I won't let \Nanyone become a casualty.
+Dialogue: 0,0:20:52.71,0:20:54.02,main,Subaru,0000,0000,0000,,I won't give any of those things away.
+Dialogue: 0,0:20:54.34,0:20:57.28,main,Subaru,0000,0000,0000,,As a knight, I can't. I can't afford to.
+Dialogue: 0,0:20:57.28,0:20:59.14,main,Subaru,0000,0000,0000,,I am Emilia's knight.
+Dialogue: 0,0:20:59.14,0:21:01.42,main,Subaru,0000,0000,0000,,I want to fight for her.
+Dialogue: 0,0:21:01.42,0:21:04.85,main,Subaru,0000,0000,0000,,But that doesn't mean Emilia's \Nthe only one I need to protect.
+Dialogue: 0,0:21:04.85,0:21:06.82,main,Subaru,0000,0000,0000,,I can't be satisfied with just that!
+Dialogue: 0,0:21:07.28,0:21:09.58,main,Subaru,0000,0000,0000,,Julius, the same goes for you, doesn't it?
+Dialogue: 0,0:21:11.59,0:21:15.42,main,Subaru,0000,0000,0000,,Knights are greedy creatures that'll \Ndo anything to look cool, after all.
+Dialogue: 0,0:21:15.42,0:21:18.13,main,Subaru,0000,0000,0000,,Even on the brink of death,\Nwe'll try to look cool until we're dead.
+Dialogue: 0,0:21:19.27,0:21:21.34,main,Subaru,0000,0000,0000,,I will save Emilia from that pervert.
+Dialogue: 0,0:21:21.73,0:21:25.22,main,Subaru,0000,0000,0000,,I will kick Gluttony's ass and \Nmake him cough up Rem's memories.
+Dialogue: 0,0:21:25.22,0:21:28.68,main,Subaru,0000,0000,0000,,I'll beat up Sirius, the one who's \Nspreading unrest throughout the city.
+Dialogue: 0,0:21:28.68,0:21:34.61,main,Subaru,0000,0000,0000,,I'll make Capella grovel and restore \Nall the people she's transformed.
+Dialogue: 0,0:21:35.43,0:21:37.98,main,Subaru,0000,0000,0000,,That's how I'll win the city back,
+Dialogue: 0,0:21:37.98,0:21:41.99,Episode Title,Title,0000,0000,0000,,Conditions of the Knight
+Dialogue: 0,0:21:38.54,0:21:40.57,main,Subaru,0000,0000,0000,,and it'll be a happy ending!
+Dialogue: 0,0:23:26.73,0:23:28.72,main,Emilia,0000,0000,0000,,It's that thing he was using...
+Dialogue: 0,0:23:33.52,0:23:35.98,italics,Al,0000,0000,0000,,What's this? I got a response.
+Dialogue: 0,0:23:37.85,0:23:38.85,main,Emilia,0000,0000,0000,,Al?
+
+ 
